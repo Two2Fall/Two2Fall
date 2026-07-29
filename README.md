@@ -19,5 +19,5 @@ I do live on Rancagua, Chile, although I was born on Venezuela. My native langua
 - Retro videogames (It fits with chiptune)
 
 # Contact
-- Discord: twellix
+- Discord: twellinae
 - Reddit: [u/twellieon](https://www.reddit.com/user/twellieon/)
